@@ -68,4 +68,4 @@ const lessons=[
 ['三平方の定理（1）','直角三角形で斜辺²=他の2辺の平方和。斜辺は直角の向かい側です。','最後に平方根を取る。','斜辺を取り違えない。'],
 ['三平方の定理（2）','辺の長さから高さ・距離・対角線を求めます。答えが図の長さとして妥当か確認します。','単位をそろえる。','平方した値を長さと答えない。'],
 ['標本調査','標本の割合を母集団に掛けて全体を推定します。偏りのない抽出が大切です。','標本数と不良数の割合を使う。','少数の偏った標本で断定しない。']
-];const renderLesson=()=>{const i=Number(unit.value),d=lessons[i];20 20 12 61 79 80 81 701 33 98 100 204 250 395 398 399 400'lesson').innerHTML=`<h3>. ：まず思い出す</h3><p></p><p><strong>必須ポイント：</strong></p><p><strong>注意：</strong></p>`};unit.addEventListener('change',renderLesson);make();renderLesson();stats();</script></html>
+];const renderLesson=()=>{const i=Number(unit.value),d=lessons[i],el=document.getElementById('lesson');el.innerHTML='<h3>'+(i+1)+'. '+d[0]+'：まず思い出す</h3><p>'+d[1]+'</p><p><strong>必須ポイント：</strong>'+d[2]+'</p><p><strong>注意：</strong>'+d[3]+'</p>'};unit.addEventListener('change',renderLesson);make();renderLesson();stats();</script></html>
