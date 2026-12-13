@@ -1,4 +1,4 @@
-# KNN15MATH — 数学AI先生 Ver.4
+# 15MATH — 数学AI先生 Ver.4
 
 高校受験向け、中学数学全30単元の基礎練習アプリです。
 
@@ -40,7 +40,7 @@ HTML/CSS/JavaScriptのみで動作し、生成AI API・APIキー・サーバー�
 
 ## GitHub Pages
 Settings → Pages → Deploy from a branch → main → / (root) → Save。
-公開後の予定URL: https://knnkanda.github.io/KNN15MATH/
+公開URL: https://knnkanda.github.io/15MATH/
 
 ## 制約
 全30単元の基礎問題を収録していますが、全出題形式を網羅していません。手書き画像認識、自由記述の証明採点、高度な途中式添削は未実装です。
